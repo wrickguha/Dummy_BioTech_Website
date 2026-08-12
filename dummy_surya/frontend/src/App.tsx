@@ -3,6 +3,7 @@ import CustomCursor from './components/CustomCursor/CustomCursor';
 import Navbar from './components/Navbar/Navbar';
 import Hero from './components/Hero/Hero';
 import ResearchStats from './components/ResearchStats/ResearchStats';
+import LabMembers from './components/LabMembers/LabMembers';
 
 // Lazy load below-the-fold sections for performance
 const ResearchFocus = lazy(() => import('./components/ResearchFocus/ResearchFocus'));
@@ -115,6 +116,8 @@ export default function App() {
 
         {/* Research statistics */}
         <ResearchStats />
+
+        <LabMembers />
 
         {/* Lazy-loaded sections */}
         <Suspense fallback={<SectionSkeleton />}>
