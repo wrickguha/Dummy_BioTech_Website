@@ -7,6 +7,7 @@ const NAV_LINKS = [
   { label: 'Publications', href: '#publications' },
   { label: 'Projects', href: '#featured-research' },
   { label: 'Journey', href: '#journey' },
+  { label: 'Lab Members', href: '#lab-members' },
   { label: 'Awards', href: '#awards' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
