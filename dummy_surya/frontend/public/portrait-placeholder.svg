@@ -1,0 +1,88 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="150" y1="40" x2="760" y2="1060" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1E33"/>
+      <stop offset="0.52" stop-color="#112A43"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(325 260) rotate(90) scale(220 220)">
+      <stop stop-color="#20B8A6" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#20B8A6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(620 280) rotate(90) scale(240 240)">
+      <stop stop-color="#4D8DFF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#4D8DFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="suit" x1="250" y1="500" x2="650" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D2F45"/>
+      <stop offset="1" stop-color="#0A1627"/>
+    </linearGradient>
+
+    <linearGradient id="skin" x1="440" y1="310" x2="500" y2="515" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7D7C4"/>
+      <stop offset="1" stop-color="#EFC2A0"/>
+    </linearGradient>
+
+    <linearGradient id="shirt" x1="400" y1="600" x2="500" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F3EE"/>
+      <stop offset="1" stop-color="#DFE7EE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="330" cy="260" r="220" fill="url(#glowA)"/>
+  <circle cx="620" cy="300" r="240" fill="url(#glowB)"/>
+
+  <g opacity="0.28" stroke="#7DD3CF" stroke-width="2">
+    <path d="M120 720C210 610 320 560 420 610C490 645 580 740 720 700"/>
+    <path d="M140 780C250 700 330 680 400 710C520 760 630 860 760 825"/>
+    <path d="M180 240C250 190 300 170 356 182"/>
+    <path d="M560 182C620 190 680 220 740 300"/>
+  </g>
+
+  <g opacity="0.12" stroke="#E2E8F0">
+    <path d="M80 170H820"/>
+    <path d="M80 930H820"/>
+    <path d="M210 100V1000"/>
+    <path d="M690 100V1000"/>
+  </g>
+
+  <path d="M420 450C440 470 455 482 455 520H445C445 485 423 472 410 457L401 435H420V450Z" fill="#E8BE9A"/>
+  <path d="M480 450C460 470 445 482 445 520H455C455 485 477 472 490 457L499 435H480V450Z" fill="#E8BE9A"/>
+
+  <path d="M360 355C360 272 420 210 450 210C480 210 540 272 540 355V430C540 505 493 560 450 560C407 560 360 505 360 430V355Z" fill="url(#skin)"/>
+
+  <path d="M350 350C350 245 388 150 450 140C520 130 585 195 585 310C585 330 579 357 570 377L570 370C553 288 508 232 450 232C392 232 347 288 330 370L330 360C334 355 340 352 350 350Z" fill="#162B3E"/>
+  <path d="M332 360C342 320 370 265 390 240C420 205 470 190 510 201C548 212 581 244 598 284C605 301 612 319 611 344C611 348 610 353 608 359C593 328 566 294 535 274C500 252 459 242 430 249C392 258 360 293 344 335L332 360Z" fill="#1A334D"/>
+  <path d="M353 340C390 295 415 286 451 286C486 286 515 299 544 334C526 324 492 316 455 316C418 316 379 326 353 340Z" fill="#203B59"/>
+
+  <path d="M396 392C405 388 418 385 431 387C444 389 457 395 470 392C478 390 484 394 487 402C466 410 454 421 448 434C443 425 433 416 420 411C407 406 398 401 396 392Z" fill="#E6B195" opacity="0.55"/>
+  <path d="M423 432C435 438 438 444 448 444C460 444 464 438 476 432" stroke="#9C5A47" stroke-width="4" stroke-linecap="round"/>
+  <path d="M422 467H478" stroke="#B87A5B" stroke-width="4" stroke-linecap="round"/>
+
+  <circle cx="410" cy="418" r="5" fill="#1C2430"/>
+  <circle cx="490" cy="418" r="5" fill="#1C2430"/>
+  <path d="M438 445C444 451 449 454 456 445" stroke="#8B5A49" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M360 425C349 432 346 449 350 465C354 482 374 492 387 488V430C382 425 368 421 360 425Z" fill="#E7C0A3"/>
+  <path d="M540 425C551 432 554 449 550 465C546 482 526 492 513 488V430C518 425 532 421 540 425Z" fill="#E7C0A3"/>
+
+  <path d="M270 640C330 590 390 570 450 570C510 570 598 590 630 640L690 1000H210L270 640Z" fill="url(#suit)"/>
+  <path d="M380 575H520L548 640H350L380 575Z" fill="#F3F3F0"/>
+  <path d="M330 640L450 730L570 640L592 1000H308L330 640Z" fill="url(#shirt)"/>
+  <path d="M392 575L450 665L508 575L468 1000H432L392 575Z" fill="#F9F8F3"/>
+  <path d="M420 575L450 645L480 575" stroke="#D9E2EB" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g opacity="0.6" stroke="#20B8A6" stroke-width="2">
+    <path d="M445 700V880"/>
+    <path d="M410 760H480"/>
+    <circle cx="445" cy="740" r="15" fill="#20B8A6" fill-opacity="0.14"/>
+    <circle cx="445" cy="820" r="15" fill="#4D8DFF" fill-opacity="0.12"/>
+  </g>
+
+  <path d="M270 1000H630L690 1100H210L270 1000Z" fill="#0F2137"/>
+  <ellipse cx="450" cy="1060" rx="220" ry="32" fill="#020B15" opacity="0.45"/>
+</svg>
