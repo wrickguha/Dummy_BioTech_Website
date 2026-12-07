@@ -73,7 +73,7 @@ export default function Navbar() {
             href="#hero"
             onClick={(e) => { e.preventDefault(); handleNavClick('#hero'); }}
             className="group"
-            aria-label="Dr. Surya Ramachandran — Home"
+            aria-label="Dr. Pratik Guha — Home"
             data-cursor="view"
           >
             <span
@@ -88,7 +88,7 @@ export default function Navbar() {
               }}
               className="group-hover:text-teal transition-colors"
             >
-              DR. SURYA RAMACHANDRAN
+              Dr. Pratik Guha
             </span>
           </a>
 
@@ -209,7 +209,7 @@ export default function Navbar() {
             {/* Close area */}
             <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 80, display: 'flex', alignItems: 'center', paddingLeft: 24 }}>
               <span style={{ fontFamily: 'Inter', fontSize: '0.65rem', letterSpacing: '0.22em', textTransform: 'uppercase', color: '#F7F5F0', fontWeight: 600 }}>
-                DR. SURYA RAMACHANDRAN
+                Dr. Pratik Guha
               </span>
             </div>
 

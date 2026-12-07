@@ -6,7 +6,7 @@ export default function About() {
   return (
     <section
       id="about"
-      aria-label="About Dr. Surya Ramachandran"
+      aria-label="About Dr. Pratik Guha"
       ref={ref}
       style={{
         padding: 'clamp(4rem, 8vw, 7rem) clamp(1.5rem, 5vw, 4rem)',
@@ -47,7 +47,7 @@ export default function About() {
               {/* Replace with actual portrait */}
               <img
                 src="/portrait-about.jpg"
-                alt="Dr. Surya Ramachandran"
+                alt="Dr. Pratik Guha"
                 style={{
                   position: 'absolute',
                   inset: 0,
@@ -138,7 +138,7 @@ export default function About() {
             {/* Biography paragraphs */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
               <p className="body-text">
-                Dr. Surya Ramachandran is an Associate Professor of Medical Biotechnology at Gujarat Biotechnology University, Gandhinagar — one of India's specialised public universities dedicated to biotechnology education and research.
+                Dr. Pratik Guha is an Associate Professor of Medical Biotechnology at Gujarat Biotechnology University, Gandhinagar — one of India's specialised public universities dedicated to biotechnology education and research.
               </p>
               <p className="body-text">
                 Her research investigates the molecular and cellular mechanisms underlying inflammatory macrovascular disease, type 2 diabetes-related pathogenesis, and their intersections with cardiovascular disease. She applies advanced molecular biology and omics approaches to decipher disease mechanisms at the cellular level.

@@ -115,7 +115,7 @@ export default function Footer() {
                 marginBottom: 12,
               }}
             >
-              DR. SURYA RAMACHANDRAN
+              Dr. Pratik Guha
             </p>
             <p style={{ fontFamily: 'Inter', fontSize: '0.8rem', color: 'rgba(203,213,225,0.45)', lineHeight: 1.7 }}>
               Associate Professor<br />
@@ -193,7 +193,7 @@ export default function Footer() {
         {/* Bottom row */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
           <p style={{ fontFamily: 'Inter', fontSize: '0.72rem', color: 'rgba(203,213,225,0.3)' }}>
-            © {year} Dr. Surya Ramachandran. All rights reserved.
+            © {year} Dr. Pratik Guha. All rights reserved.
           </p>
           <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
             <div style={{ width: 5, height: 5, borderRadius: '50%', background: '#20B8A6', opacity: 0.7 }} />

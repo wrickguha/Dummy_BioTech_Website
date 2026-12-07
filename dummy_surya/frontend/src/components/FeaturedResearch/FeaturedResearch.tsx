@@ -151,7 +151,7 @@ export default function FeaturedResearch() {
 
             {/* Metadata items */}
             {[
-              { label: 'Principal Investigator', value: 'Dr. Surya Ramachandran' },
+              { label: 'Principal Investigator', value: 'Dr. Pratik Guha' },
               { label: 'Funding Agency', value: 'Indian Council of Medical Research (ICMR)' },
               { label: 'Project Duration', value: '2025 – 2028  (3 years)' },
               { label: 'Institution', value: 'Gujarat Biotechnology University, Gandhinagar' },

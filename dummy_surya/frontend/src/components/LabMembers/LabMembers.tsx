@@ -1,6 +1,6 @@
 const members = [
   {
-    name: 'Dr. Surya Ramachandran',
+    name: 'Dr. Pratik Guha',
     role: 'Principal Investigator',
     focus: 'Atherosclerosis and vascular inflammation',
     initials: 'SR',
