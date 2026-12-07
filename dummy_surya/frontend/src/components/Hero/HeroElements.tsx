@@ -156,9 +156,9 @@ export function HeroContent() {
             letterSpacing: '-0.02em',
           }}
         >
-          Dr. Surya<br />
+          Dr. Pratik<br />
           <span style={{ fontStyle: 'italic', color: 'rgba(247,245,240,0.75)' }}>
-            Ramachandran
+            Guha
           </span>
         </h1>
       </motion.div>
